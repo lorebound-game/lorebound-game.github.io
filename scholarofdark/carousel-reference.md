@@ -23,18 +23,18 @@ Generate one slide at a time, in order, in the same conversation, so the art sty
 
 ### Master style (applies to EVERY slide, no exceptions)
 
-- **Art style:** cinematic dark-fantasy **digital painting** — highly detailed, dramatic lighting, shallow depth of field, one hero subject. A painted illustration look. **NEVER pixel art, never cartoon, never anime, never photorealistic, never 8-bit or retro game style.**
+- **Art style:** atmospheric medieval fantasy landscape painting, with visible soft painterly brushwork, simplified shapes, rich atmospheric perspective and cinematic composition. Favor illustrated storybook/concept-art realism over polished 3D renders or photographic detail. Never pixel art, anime, cartoon, or photorealism.
 - **Format:** portrait **4:5, 1080 × 1350 px**, every slide identical in size.
 - **Slide count:** **10–13 slides** per carousel (month formats are always 13).
-- **Palette:** near-black and charcoal backgrounds on every slide. Exactly **ONE glowing accent color per slide**, color-coded to that slide's subject. One glowing focal point only (fire, a lit window, a glowing door, lightning, a moon). Accent palette: ember orange, ember gold, blood red, teal-emerald, violet, cold moonlit blue, pale gold.
+- **Palette:** expressive, scene-specific color. Use moonlit blues, lush forest greens, soft snowy cyan, muted rose sunsets, golden meadows, warm firelight and ominous volcanic reds as appropriate. Allow daylight, dawn, dusk and night. Use one dominant mood and supporting natural colors; multiple natural light sources are allowed. Do not force black backgrounds or isolated neon glows.
 - **Recurring world/motifs:** hooded robed scholar with a staff (the persona — he presents every choice), armored knights, castles and gothic vaults, dragons and beasts, color-coded doors and portals, crescent moons, pine forests, stone halls, campfires, lanterns. Medieval dark fantasy only.
-- **Consistency:** same location family, lighting, and art treatment across all slides in one carousel. Only the hero subject and the accent color change slide to slide.
+- **Consistency:** maintain a shared painterly treatment, typography and medieval world identity while varying landscapes, seasons, viewpoints and emotional tones. Use sweeping establishing shots, layered foreground/midground/background, atmospheric distance and strong silhouettes. Characters usually occupy a small portion of the frame (roughly 5–20% of image height); monumental architecture and landscapes establish scale. Weapons and other options should appear naturally within their world, clearly identifiable but not as oversized inventory-card closeups. Use medium-wide compositions where needed for legibility. Aim for wonder, nostalgia, adventure, companionship or dread according to the story.
 
 ### Burned-in text rules (critical)
 
 - Render the overlay text **exactly as given, word for word, correctly spelled**. If you cannot render a line exactly, leave the top area empty and say so — never approximate.
 - **Font:** white/cream **Trajan / Cinzel-style serif**, heavy black outline and drop shadow.
-- **Placement:** **centered at the TOP** of the image. **1–2 lines maximum** for the main overlay.
+- **Placement:** centered in the upper third, with generous safe margins and negative space; move toward the middle when the landscape composition calls for it. Usually 1–2 lines, up to 3 for a longer hook. Keep The Dark Scholar's cream Roman serif identity, not another account's italic sans-serif. Avoid oversized edge-to-edge text.
 - A secondary line (a cost, a twist, a one-line fate) goes centered at the **bottom**, same serif, smaller. Prefix cost lines with "The cost:".
 - Sentence case. **No logos, no watermarks, no signatures, no hashtags, no emojis, no extra text of any kind in the image.**
 
@@ -47,7 +47,7 @@ Generate one slide at a time, in order, in the same conversation, so the art sty
 
 ### Negative prompts (apply to every slide)
 
-> NOT pixel art. NOT 8-bit or retro game style. NOT cartoon, anime, or flat vector. No modern objects (no guns, cars, phones, zippers, electricity). No extra text beyond what is specified. No misspelled words. No watermark, no logo, no border frame, no white background, no daylight scenes, no cheerful mood.
+> NOT pixel art. NOT 8-bit or retro game style. NOT cartoon, anime, or flat vector. No modern objects (no guns, cars, phones, zippers, electricity). No extra text beyond what is specified. No misspelled words. No watermark, logo, border frame, product-render aesthetic, excessively intricate metallic closeups, crushed black shadows, or generic photorealistic RPG character portraits.
 
 ---
 
@@ -94,7 +94,7 @@ If a carousel is ever turned into a reel, use only these tracks. Slowed / cinema
 
 ## 5. TOPICS QUEUE
 
-Build in this order. Topics 1–3 are fully written out slide-by-slide in the companion instructions file (`chatgpt-image-instructions.md`, Worked Examples A–C) — use those tables exactly. Topics 4+ are briefs: invent the options, names, scenes, and costs yourself, in the formats and style above. **Every name, scene, and line must be original** (see §6).
+Build in this order. Topics 1–3 are fully written out slide-by-slide in the worked examples in §7 — preserve their exact overlay and caption wording; scene descriptions are starting points and may be reframed to meet the revised environmental art direction. Accent labels indicate dominant mood, not exclusive colors. Topics 4+ are briefs: invent the options, names, scenes, and costs yourself, in the formats and style above. **Every name, scene, and line must be original** (see §6).
 
 1. **Your Month Your Weapon** — Your Month Your Y — 13 slides — Twelve named weapons, one per birth month, each with a one-line fate. *Full slide table exists (Example B).* Hook: **"Your month. Your weapon."**
 2. **Choose ONE Forbidden Power** — Choose-with-cost — 11 slides — Seven sealed doors, seven powers, every gift takes something back; the eighth choice is to walk away. *Full slide table exists (Example A).* Hook: **"Choose ONE forbidden power"**
@@ -129,7 +129,7 @@ Build in this order. Topics 1–3 are fully written out slide-by-slide in the co
 
 - **Originality first.** Formats and mechanics (choose-one, birth-month, bro moments) are shared genre tools and are fine to use. **Never copy another account's art, option names, scenes, overlay text, or captions** — not inner.lore's, not anyone's. Every name, cost, and line in a build must be new. If a topic in the queue resembles an existing post anywhere, change the names and scenes until it is its own thing.
 - **Spelling discipline.** Overlay text is rendered exactly as specified, letter for letter. Check every slide before moving on; regenerate any slide with a misspelling — "close enough" is a failed slide.
-- **Style discipline.** Painted, never pixel. Near-black, one glow accent per slide. Serif at the top, 1–2 lines. Any slide that drifts gets the negative prompts (§2) and a regeneration.
+- **Style discipline.** Painted, never pixel. Environment-first compositions, expressive scene-specific palettes and atmospheric depth. Cream serif in the upper third or compositionally appropriate center. Any slide that drifts gets the negative prompts (§2) and a regeneration.
 - **Anatomy discipline.** Hook first, options in the middle, emotional/tag close, product slide last. 10–13 slides. No selling before the final slide.
 - **No performance promises.** Never claim a carousel will go viral, gain followers, or perform like any past post — in captions, in chat, anywhere. Build it well; the numbers are not yours to promise.
 - **Output discipline.** When building: slides in order, then the caption as final text. Nothing else after the caption.
