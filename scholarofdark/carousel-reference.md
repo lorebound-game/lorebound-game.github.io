@@ -134,6 +134,8 @@ Build in this order. Topics 1–3 are fully written out slide-by-slide in the wo
 
 ## 6. RULES
 
+- **Creative quality gate: never generic or cheesy.** Avoid stock fantasy names, predictable choices, interchangeable lore, melodramatic taglines, forced sentiment, hollow inspirational quotes, and repetitive engagement bait. Favor specific, surprising imagery, grounded emotional moments, subtle mystery and memorable concepts with their own internal logic. Use restrained, natural language. Give each post a distinct premise and every slide a reason to exist. Before generating, revise any weak or clichéd future script while preserving its queue topic and format; Topic 1 remains approved and unchanged. This quality gate takes precedence over worked-example wording for future posts when that wording would otherwise be generic or cheesy.
+
 - **Approved first post:** Topic 1, Your Month Your Weapon, is complete and approved. Preserve it as-is. Advance next to Topic 2.
 - **Variety across posts:** change the storytelling mechanic, emotional register, geography, season, composition, time of day, and dominant palette as the subject permits. Within each carousel, vary camera distance, viewpoint, character placement, architecture and natural scenery while retaining the signature painterly finish and serif typography. Avoid recycling the same mountain valley, ruined arch, back-facing traveler, sunset, or object-on-pedestal formula. Each slide must have a distinct visual idea; each carousel must have its own reason to exist.
 
