@@ -30,6 +30,13 @@ Generate one slide at a time, in order, in the same conversation, so the art sty
 - **Recurring world/motifs:** hooded robed scholar with a staff (the persona — he presents every choice), armored knights, castles and gothic vaults, dragons and beasts, color-coded doors and portals, crescent moons, pine forests, stone halls, campfires, lanterns. Medieval dark fantasy only.
 - **Consistency:** maintain a shared painterly treatment, typography and medieval world identity while varying landscapes, seasons, viewpoints and emotional tones. Use sweeping establishing shots, layered foreground/midground/background, atmospheric distance and strong silhouettes. Characters usually occupy a small portion of the frame (roughly 5–20% of image height); monumental architecture and landscapes establish scale. Weapons and other options should appear naturally within their world, clearly identifiable but not as oversized inventory-card closeups. Use medium-wide compositions where needed for legibility. Aim for wonder, nostalgia, adventure, companionship or dread according to the story.
 
+### Composition and finish
+
+- Paint each scene as a remembered adventure: softly textured brushwork, simplified natural shapes, layered foreground/midground/background, atmospheric distance, clear silhouettes and a readable focal subject. Avoid shallow-depth-of-field product photography.
+- Make the setting as compelling as the named object. Small back-facing travelers, winding paths, pine forests, bridges, castles and monumental terrain create a sense of scale. Adapt the distance for weapon readability without turning the image into an inventory card.
+- Use rich but controlled saturation, warm highlights against cool shadows, and visible detail in dark areas. Convey nostalgia, wonder, loyalty or dread as appropriate. The scholar is a recurring persona, not a compulsory figure in every image.
+- Reserve at least 6% outer margins for text. Keep the headline proportionate, readable on a phone, with medium-bold ivory Roman serif and a dark outline; preserve natural negative space.
+
 ### Burned-in text rules (critical)
 
 - Render the overlay text **exactly as given, word for word, correctly spelled**. If you cannot render a line exactly, leave the top area empty and say so — never approximate.
