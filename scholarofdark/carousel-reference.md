@@ -21,6 +21,8 @@ Generate one slide at a time, in order, in the same conversation, so the art sty
 
 ## 2. STYLE REFERENCE
 
+**Owner-approved closing rule:** No product slides, wallpaper pack advertisements, link-in-bio text or commercial CTAs. Retain a final atmospheric closing image with a meaningful question, revelation or emotional payoff. This supersedes all earlier product-slide requirements and example product lines. Keep caption hashtags and noncommercial engagement natural.
+
 ### Owner-approved production standard (supersedes conflicting older rules)
 
 - **ALL text in ALL CAPS:** titles, subtitles, costs, calls to action and product text. Use consistent ivory Trajan/Cinzel-style Roman serif, dark outline and subtle shadow. Verify every letter, punctuation mark and line against the approved uppercase script before export. Never mix lowercase, title case or small caps. For exact typography, generate artwork with reserved text areas and apply a consistent typeset overlay when necessary.
