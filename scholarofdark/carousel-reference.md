@@ -21,6 +21,15 @@ Generate one slide at a time, in order, in the same conversation, so the art sty
 
 ## 2. STYLE REFERENCE
 
+### Owner-approved production standard (supersedes conflicting older rules)
+
+- **ALL text in ALL CAPS:** titles, subtitles, costs, calls to action and product text. Use consistent ivory Trajan/Cinzel-style Roman serif, dark outline and subtle shadow. Verify every letter, punctuation mark and line against the approved uppercase script before export. Never mix lowercase, title case or small caps. For exact typography, generate artwork with reserved text areas and apply a consistent typeset overlay when necessary.
+- **Stronger color separation:** bold, saturated yet controlled scene-specific palettes; strong complementary warm/cool contrast, luminous highlights and rich deep shadows with detail. Distinguish slides dramatically: icy cyan, crimson, amber, violet, emerald, slate blue, etc. Avoid gray/brown haze, washed-out pastels, muddy midtones and uniform warm lighting.
+- **Painting finish:** retain a non-pixel fantasy illustration identity, but use crisp readable silhouettes, intentional edge definition and selective detail. Avoid excessive smeared brushwork, canvas texture, flat fog and dull desaturation. Wide environmental storytelling with varied camera angles, locations, scale and characters; no repetitive inventory-card compositions.
+- **Creative quality:** avoid generic fantasy names, cheesy lines, repetitive scenery and predictable lore. Every power must have a concrete, substantial, clearly stated consequence without obvious loopholes; vary the kind of sacrifice rather than repeating memory loss or lifespan costs.
+- **Workflow:** approve the complete script and composition plan internally, generate one slide at a time, check text and color contrast, and export exact 1080 × 1350. Post 001 is approved unchanged. Post 002 requires a complete rebuild under this standard; do not advance the queue until reviewed.
+
+
 ### Master style (applies to EVERY slide, no exceptions)
 
 - **Art style:** cinematic dark-fantasy **digital painting** — highly detailed, dramatic lighting, shallow depth of field, one hero subject. A painted illustration look. **NEVER pixel art, never cartoon, never anime, never photorealistic, never 8-bit or retro game style.**
