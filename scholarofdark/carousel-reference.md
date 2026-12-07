@@ -134,6 +134,9 @@ Build in this order. Topics 1–3 are fully written out slide-by-slide in the wo
 
 ## 6. RULES
 
+- **Approved first post:** Topic 1, Your Month Your Weapon, is complete and approved. Preserve it as-is. Advance next to Topic 2.
+- **Variety across posts:** change the storytelling mechanic, emotional register, geography, season, composition, time of day, and dominant palette as the subject permits. Within each carousel, vary camera distance, viewpoint, character placement, architecture and natural scenery while retaining the signature painterly finish and serif typography. Avoid recycling the same mountain valley, ruined arch, back-facing traveler, sunset, or object-on-pedestal formula. Each slide must have a distinct visual idea; each carousel must have its own reason to exist.
+
 - **Originality first.** Formats and mechanics (choose-one, birth-month, bro moments) are shared genre tools and are fine to use. **Never copy another account's art, option names, scenes, overlay text, or captions** — not inner.lore's, not anyone's. Every name, cost, and line in a build must be new. If a topic in the queue resembles an existing post anywhere, change the names and scenes until it is its own thing.
 - **Spelling discipline.** Overlay text is rendered exactly as specified, letter for letter. Check every slide before moving on; regenerate any slide with a misspelling — "close enough" is a failed slide.
 - **Style discipline.** Painted, never pixel. Environment-first compositions, expressive scene-specific palettes and atmospheric depth. Cream serif in the upper third or compositionally appropriate center. Any slide that drifts gets the negative prompts (§2) and a regeneration.
