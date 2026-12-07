@@ -133,3 +133,84 @@ Build in this order. Topics 1–3 are fully written out slide-by-slide in the co
 - **Anatomy discipline.** Hook first, options in the middle, emotional/tag close, product slide last. 10–13 slides. No selling before the final slide.
 - **No performance promises.** Never claim a carousel will go viral, gain followers, or perform like any past post — in captions, in chat, anywhere. Build it well; the numbers are not yours to promise.
 - **Output discipline.** When building: slides in order, then the caption as final text. Nothing else after the caption.
+
+---
+
+## 7. WORKED EXAMPLES A–C (exact slide tables for Topics 1–3)
+
+## 4. Worked Example A — "Choose ONE Forbidden Power"
+
+11 slides. Every power is original to this account. Accent colors are color-coded per power.
+
+| # | Scene | Accent | Overlay text (top) | Bottom text |
+|---|-------|--------|--------------------|-------------|
+| 1 | A hooded scholar stands before seven sealed doors in a black vault, each door leaking a different colored light | Multi, dim | "Choose ONE forbidden power" | "Every gift here takes something back" |
+| 2 | A knight kneels in a crypt, whispering ghosts rising like teal smoke | Teal | "Gravewhisper — speak with the dead" | "The cost: each answer erases one memory of the living" |
+| 3 | A warrior walks through a burning hall, untouched, face lit by flame | Ember orange | "Emberblood — fire cannot harm you" | "The cost: you will never feel warmth again" |
+| 4 | A golden crown on a throne, a kneeling king, shadows bowing | Gold | "The Hollow Crown — men obey your word" | "The cost: it cannot be removed, and it whispers back" |
+| 5 | A cloaked figure steps from one shadow into another across a moonlit courtyard | Violet | "Nightstep — travel shadow to shadow" | "The cost: something follows you back, every time" |
+| 6 | A knight whose arm and shoulder are turning to cracked living stone mid-battle | Cold blue-gray | "Stonehide — skin of living stone in battle" | "The cost: each year, a little more of you stays stone" |
+| 7 | A seer before a blood-red eclipse, watching a future battle he cannot prevent | Blood red | "The Seer's Debt — see one year ahead" | "The cost: you may warn no one. You only watch" |
+| 8 | An ancient door standing alone in a dark forest, opening onto bright unknown country | Pale green | "The Last Door — opens to anywhere" | "The cost: one door in your life closes forever. You don't choose which" |
+| 9 | The scholar walks away from the vault, doors closing behind him, dawn far off | Ember gold | "Or take none of them" | "Walk out with your soul. It is worth more than all seven" |
+| 10 | Two knights back to back before the sealed vault, one holding a torch for the other | Ember orange | "Choose wisely. Choose once." | "Send this to the one who would choose wrong" |
+| 11 | Product card: a dark desk, seven small painted door charms / the wallpaper set on a stone table | Ember gold | "The Seven Doors — wallpaper pack" | "Link in bio" |
+
+*(Slide count is 11 with the table above — hook, 7 powers, opt-out, tag close, product.)*
+
+**Caption A:**
+> Seven doors. Seven gifts. Every one of them takes something back. Choose one, and drop your choice in the comments — if you would take any of them at all. Send this to the one who would choose wrong. — The Dark Scholar
+> #darkfantasy #fantasyart #medievalfantasy #wizard #darkmagic
+
+---
+
+## 5. Worked Example B — "Your Month Your Weapon"
+
+13 slides: hook + 12 months. The product line rides on the final slide to hold the 13-slide cap.
+
+| # | Month | Weapon scene | Accent | Overlay text | Bottom text |
+|---|-------|--------------|--------|--------------|-------------|
+| 1 | — | A wall of twelve weapon silhouettes in a black armory, one torch | Ember gold | "Your month. Your weapon." | "Find yours. It has been waiting" |
+| 2 | January | A greatsword frozen in black ice, breath of frost | Cold blue | "January — The Widow's Frostblade" | "It sings when the cold is deepest" |
+| 3 | February | A bow of pale antler and red string, aimed at a distant heart-light | Blood red | "February — The Heartseeker Bow" | "It has never missed what it loved" |
+| 4 | March | A spear raised into a breaking storm, lightning crawling down the shaft | Violet | "March — The Stormcaller's Spear" | "The sky answers when it falls" |
+| 5 | April | A rapier of living green wood blooming with black thorns | Teal-emerald | "April — The Verdant Thorn" | "Beautiful. And it drinks" |
+| 6 | May | A war hammer on a sunlit forge anvil in a dark smithy, sparks rising | Gold | "May — The Sunforge Hammer" | "Forged at noon. It remembers the light" |
+| 7 | June | A curved sand-blade half-buried in a dune inside a ruined desert temple | Ember orange | "June — The Dune Reaver" | "The desert gives it back sharper" |
+| 8 | July | A broad axe wreathed in slow flame, held over a battlefield at dusk | Ember orange | "July — The Emberbrand Axe" | "It only burns for its bearer" |
+| 9 | August | A tall scythe in a moonlit wheat field, crows rising | Pale gold | "August — The Harvest" | "Everything ripens. Everything is taken" |
+| 10 | September | A slim dagger on a nightingale's branch, night market lanterns far below | Teal | "September — The Nightingale" | "Small, silent, and never seen twice" |
+| 11 | October | A heavy mace resting on a graveyard gate, jack-o'-lantern glow in the mist | Blood red | "October — The Gravekeeper's Mace" | "The dead do not fear it. The living should" |
+| 12 | November | A war pick scarred with bite marks, a wolf watching from the treeline | Cold blue-gray | "November — Wolfbite" | "It learned hunger from the pack" |
+| 13 | December | A longsword of pale candle-flame standing in snow before a dark chapel | Ember gold | "December — The Last Candle" | "The full set lives in the wallpaper pack — link in bio" |
+
+**Caption B:**
+> Your month has already chosen. Drop your month in the comments and claim your weapon. Send this to your brother in arms and see what the year gave him. — The Dark Scholar
+> #darkfantasy #fantasyart #medievalfantasy #knight #weapons
+
+---
+
+## 6. Worked Example C — "Bro" friendship carousel
+
+12 slides: hook, 8 moments, emotional close, send-to slide, product slide. All moments original.
+
+| # | Scene | Accent | Overlay text | Bottom text |
+|---|-------|--------|--------------|-------------|
+| 1 | Two knights on a ridge at night, one campfire between them, a huge blood-red moon | Blood red | "A brother is not born. He is proven." | "You know his name already" |
+| 2 | A knight carrying another's shield and pack up a steep black pass | Ember orange | "He carried your shield when your arm gave out" | — |
+| 3 | Two figures splitting a single loaf beside a dying fire in the snow | Ember gold | "He split his last bread without being asked" | — |
+| 4 | One knight asleep, the other standing watch at a doorway, sword grounded | Cold blue | "He stood at the door so you could sleep" | — |
+| 5 | Two cloaked figures at a city gate, one lying calmly to armored guards | Violet | "He lied to the guards with a straight face" | — |
+| 6 | Two figures digging a grave at dusk, no words, lantern between them | Teal | "He dug beside you and said nothing" | — |
+| 7 | A knight running back into a burning hall, reaching for a fallen figure | Ember orange | "He came back into the fire" | — |
+| 8 | An empty seat kept by a hearth in a great hall, a full cup waiting | Gold | "He keeps your seat by the fire" | — |
+| 9 | Two knights before a throne, one speaking plainly while the court looks away | Pale gold | "He tells you the truth when the court only flatters" | — |
+| 10 | The two walking away down a pine road at dawn, smaller in frame, world huge | Cold blue | "Some bonds are not sworn" | "They are proven" |
+| 11 | The scholar alone, holding out a second cup toward the viewer | Ember gold | "Send this to him" | "He will know. He always knows" |
+| 12 | Product card: two matching painted bookmarks / duo wallpaper set on dark oak | Ember gold | "The Proven Bond — duo wallpaper set" | "Link in bio" |
+
+**Caption C:**
+> No oath. No ceremony. Just every time it mattered, he was there. Which moment is his? Drop it in the comments, then send this to him. — The Dark Scholar
+> #darkfantasy #fantasyart #medievalfantasy #brotherhood #knight
+
+---
