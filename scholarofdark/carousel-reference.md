@@ -25,40 +25,40 @@ Generate one slide at a time, in order, in the same conversation, so the art sty
 
 ### Owner-approved production standard (supersedes conflicting older rules)
 
-- **ALL text in ALL CAPS:** titles, subtitles, costs, calls to action and product text. Use consistent ivory Trajan/Cinzel-style Roman serif, dark outline and subtle shadow. Verify every letter, punctuation mark and line against the approved uppercase script before export. Never mix lowercase, title case or small caps. For exact typography, generate artwork with reserved text areas and apply a consistent typeset overlay when necessary.
+- **ALL text in ALL CAPS:** titles, subtitles, costs, calls to action and closing text. Use consistent ivory Trajan/Cinzel-style Roman serif, dark outline and subtle shadow. Verify every letter, punctuation mark and line against the approved uppercase script before export. Never mix lowercase, title case or small caps. For exact typography, generate artwork with reserved text areas and apply a consistent typeset overlay when necessary.
 - **Stronger color separation:** bold, saturated yet controlled scene-specific palettes; strong complementary warm/cool contrast, luminous highlights and rich deep shadows with detail. Distinguish slides dramatically: icy cyan, crimson, amber, violet, emerald, slate blue, etc. Avoid gray/brown haze, washed-out pastels, muddy midtones and uniform warm lighting.
-- **Painting finish:** retain a non-pixel fantasy illustration identity, but use crisp readable silhouettes, intentional edge definition and selective detail. Avoid excessive smeared brushwork, canvas texture, flat fog and dull desaturation. Wide environmental storytelling with varied camera angles, locations, scale and characters; no repetitive inventory-card compositions.
+- **Painting finish (FINAL OWNER APPROVAL, 2026-12-07):** high-resolution pixel-inspired fantasy painting, matching the approved Lantern Scholar and Spectral King / GRAVEWHISPER example. Combine deliberate clustered pixel textures, subtly stepped edges, selective dithering, crisp color blocks and atmospheric depth. Use broad simplified shapes, selective detail, and readable silhouettes. No chunky 8-bit sprites, glossy CGI, photorealism, excessive micro-detail, filigree, or smeared brushwork. Use a vivid complementary accent pairing: e.g. luminous mint/turquoise against deep indigo/violet and a small amber lantern. Strong value separation; no muddy or washed-out colors. Wide environmental storytelling with varied camera angles, locations, scale and characters.
 - **Creative quality:** avoid generic fantasy names, cheesy lines, repetitive scenery and predictable lore. Every power must have a concrete, substantial, clearly stated consequence without obvious loopholes; vary the kind of sacrifice rather than repeating memory loss or lifespan costs.
 - **Workflow:** approve the complete script and composition plan internally, generate one slide at a time, check text and color contrast, and export exact 1080 × 1350. Post 001 is approved unchanged. Post 002 requires a complete rebuild under this standard; do not advance the queue until reviewed.
 
 
 ### Master style (applies to EVERY slide, no exceptions)
 
-- **Art style:** cinematic dark-fantasy **digital painting** — highly detailed, dramatic lighting, shallow depth of field, one hero subject. A painted illustration look. **NEVER pixel art, never cartoon, never anime, never photorealistic, never 8-bit or retro game style.**
+- **Art style:** cinematic dark-fantasy pixel-inspired illustration, with the refined pixel clusters and controlled detail of the approved GRAVEWHISPER reference. Not low-resolution retro sprites, cartoon, anime, or photorealism.
 - **Format:** portrait **4:5, 1080 × 1350 px**, every slide identical in size.
 - **Slide count:** **10–13 slides** per carousel (month formats are always 13).
-- **Palette (owner-approved 2026-12-07):** bright painterly scenes are APPROVED and preferred — sunrise, snowfields, golden dusk are all fine. Keep exactly **ONE dominant accent color per slide**, color-coded to that slide's subject. Accent palette: ember orange, ember gold, blood red, teal-emerald, violet, cold moonlit blue, pale gold. (This replaces the earlier near-black-only rule — the owner reviewed the bright Month/Weapon set and chose this look.)
+- **Palette (owner-approved 2026-12-07):** bright painterly scenes are APPROVED and preferred — sunrise, snowfields, golden dusk are all fine. Use one dominant hue plus a deliberate contrasting secondary hue for each scene. Accent palette: ember orange, ember gold, blood red, teal-emerald, violet, cold moonlit blue, pale gold. (This replaces the earlier near-black-only rule — the owner reviewed the bright Month/Weapon set and chose this look.)
 - **Recurring world/motifs:** hooded robed scholar with a staff (the persona — he presents every choice), armored knights, castles and gothic vaults, dragons and beasts, color-coded doors and portals, crescent moons, pine forests, stone halls, campfires, lanterns. Medieval dark fantasy only.
-- **Consistency:** same location family, lighting, and art treatment across all slides in one carousel. Only the hero subject and the accent color change slide to slide.
+- **Consistency:** keep rendering treatment and typography consistent; vary locations, lighting, palette and framing across slides.
 
 ### Burned-in text rules (critical)
 
 - Render the overlay text **exactly as given, word for word, correctly spelled**. If you cannot render a line exactly, leave the top area empty and say so — never approximate.
 - **Font:** white/cream **Trajan / Cinzel-style serif**, heavy black outline and drop shadow.
 - **Placement:** **centered at the TOP** of the image. **1–2 lines maximum** for the main overlay.
-- A secondary line (a cost, a twist, a one-line fate) goes centered at the **bottom**, same serif, smaller. Prefix cost lines with "The cost:".
-- Sentence case. **No logos, no watermarks, no signatures, no hashtags, no emojis, no extra text of any kind in the image.**
+- A secondary line (a cost, a twist, a one-line fate) goes centered at the **bottom**, same serif, smaller. Prefix cost lines with "THE COST:".
+- ALL CAPS, including subtitles and costs. **No logos, no watermarks, no signatures, no hashtags, no emojis, no extra text of any kind in the image.**
 
 ### Slide anatomy (every carousel, in this order)
 
 1. **Hook slide** — one dramatic wide scene that sells the whole premise by itself; it is the cover. Headline at top, optional smaller bottom line.
 2. **Option slides** — one slide per option / month / moment. Each gets its own scene and its own accent color. Overlay = the option's name; bottom line = its cost, twist, or one-line fate.
 3. **Emotional / tag close** — a quieter mood slide landing the feeling, then (or combined with) a "send this to…" slide aimed at one specific person: the bro, the one who would choose wrong, the duo partner.
-4. **Product slide (last, always)** — a clean dark product card: the offer (wallpaper pack, calendar, printable) displayed on a stone table or against a castle wall, embers drifting, lots of empty dark space. Accent: ember gold. Bottom text: "Link in bio." Nothing before this slide sells anything. For 13-slide month carousels, the product line rides on the final month slide instead of adding a 14th.
+4. **Atmospheric close (last):** meaningful question, revelation or emotional payoff. No commercial content. For 13-slide month carousels, the final month serves as the close.
 
 ### Negative prompts (apply to every slide)
 
-> NOT pixel art. NOT 8-bit or retro game style. NOT cartoon, anime, or flat vector. No modern objects (no guns, cars, phones, zippers, electricity). No extra text beyond what is specified. No misspelled words. No watermark, no logo, no border frame, no white background, no daylight scenes, no cheerful mood.
+> NOT chunky low-resolution sprites, glossy CGI, photorealism, cartoon, anime, flat vector, excessive micro-detail, muddy colors or heavy brush smears. No modern objects, extra text, misspellings, watermark, logo or border.
 
 ---
 
@@ -70,7 +70,7 @@ Generate one slide at a time, in order, in the same conversation, so the art sty
 2. Optional middle sentence raising the stakes or naming the twist.
 3. **Ending question** — the choice question ("Which one is yours?").
 4. CTA: "Drop your choice in the comments." / "Send this to…" / "Tag your bro."
-5. Optional soft product line + "Link in bio." — only when the carousel has a product slide.
+5. No product promotion or link-in-bio CTA.
 6. Sign-off: "— The Dark Scholar".
 7. **Hashtags: exactly 5** — always `#darkfantasy #fantasyart #medievalfantasy` + 2 rotating topic tags (e.g. #wizard #darkmagic, #knight #weapons, #brotherhood #knight).
 
@@ -105,7 +105,7 @@ If a carousel is ever turned into a reel, use only these tracks. Slowed / cinema
 
 ## 5. TOPICS QUEUE
 
-Build in this order. Topics 1–3 are fully written out slide-by-slide in the companion instructions file (`chatgpt-image-instructions.md`, Worked Examples A–C) — use those tables exactly. Topics 4+ are briefs: invent the options, names, scenes, and costs yourself, in the formats and style above. **Every name, scene, and line must be original** (see §6).
+Build in this order. Topics 1–3 have worked examples below; adapt them to the latest owner-approved rules, including stronger costs for Topic 2. Topics 4+ are briefs. **Every name, scene, and line must be original** (see §6).
 
 1. **Your Month Your Weapon** — Your Month Your Y — 13 slides — Twelve named weapons, one per birth month, each with a one-line fate. *Full slide table exists (Example B).* Hook: **"Your month. Your weapon."**
 2. **Choose ONE Forbidden Power** — Choose-with-cost — 11 slides — Seven sealed doors, seven powers, every gift takes something back; the eighth choice is to walk away. *Full slide table exists (Example A).* Hook: **"Choose ONE forbidden power"**
@@ -122,14 +122,14 @@ Build in this order. Topics 1–3 are fully written out slide-by-slide in the co
 13. **I Am the Last Door** — Dark mood — 10 slides — No choice mechanic: the scholar crosses a burning realm alone, slide by slide, until the final slide reveals what he has been walking toward. Hook: **"I am the last door"**
 14. **Choose Your Throne** — Choose-with-cost — 11 slides — Seven thrones in an empty hall; each grants a kind of rule and quietly removes a kind of freedom. Hook: **"Choose your throne. It keeps the rest."**
 15. **Your Month Your Familiar** — Your Month Your Y — 13 slides — Twelve familiars, one per month — a moth of ash, a two-headed raven, a cat that is not a cat. Hook: **"Your month. Your familiar."**
-16. **The Twelve Nights of Winter** — Seasonal — 12 slides — Twelve winter nights in the realm, one scene each: the first snow on the graves, the longest dark, the fire kept for a stranger. Ends on a calendar product slide. Hook: **"What December feels like"**
+16. **The Twelve Nights of Winter** — Seasonal — 12 slides — Twelve winter nights in the realm, one scene each: the first snow on the graves, the longest dark, the fire kept for a stranger. Ends on an atmospheric winter close. Hook: **"What December feels like"**
 17. **Choose Your Exile** — Choose-with-cost — 11 slides — Seven lands you could be banished to; each is survivable, each takes a different piece of who you were. Hook: **"Choose your exile"**
 18. **Bro — The Last Watch** — Bro moments — 12 slides — Eight night-watch moments: who takes the cold hour, who shares the last of the water, who hums so the other can sleep. Hook: **"Someone has to take the last watch"**
 19. **Choose Your Banner** — Choose-with-cost — 11 slides — Seven banners/sigils to march under; each oath binds you to something the banner will collect on later. Hook: **"Choose your banner. Swear carefully."**
 20. **The Scholar Walks Alone** — Dark mood — 10 slides — No choice mechanic: one figure, one road, ten landscapes of increasing emptiness; final slide is a single lit window. Hook: **"The road does not end. It empties."**
 21. **Your Month Your Mount** — Your Month Your Y — 13 slides — Twelve mounts, one per month, from a snow-white destrier to a skeletal horse that fears nothing. Hook: **"Your month. Your mount."**
 22. **Choose ONE Lantern** — Choose-with-cost — 11 slides — Seven lanterns, each lights a different truth: one shows the dead, one shows liars, one shows the way home — and each light blinds you to something else. Hook: **"Choose ONE lantern"**
-23. **What Autumn Feels Like** — Seasonal — 11 slides — Ten autumn scenes in the realm — harvest graves, the last market, crows leaving — closing on a wallpaper product slide. Hook: **"What autumn feels like"**
+23. **What Autumn Feels Like** — Seasonal — 11 slides — Ten autumn scenes in the realm — harvest graves, the last market, crows leaving — closing on an atmospheric autumn scene. Hook: **"What autumn feels like"**
 24. **Choose Your Grave's Keeper** — Choose-with-cost — 11 slides — Seven keepers who will guard your grave and tell your story their way; each retelling changes what you were. Hook: **"Who keeps your grave?"**
 25. **Your Month Your Fate as a Knight** — Your Month Your Y — 13 slides — Twelve knightly fates, one per month — glory, betrayal, a quiet farm, a nameless grave — told in one line each. Hook: **"Your month. Your fate."**
 26. **The Night the Castle Burned** — Dark mood — 10 slides — No choice mechanic: ten slides inside one night, from the first candle knocked over to the scholar watching from the ridge at dawn. Hook: **"It was not the dragon"**
@@ -140,8 +140,8 @@ Build in this order. Topics 1–3 are fully written out slide-by-slide in the co
 
 - **Originality first.** Formats and mechanics (choose-one, birth-month, bro moments) are shared genre tools and are fine to use. **Never copy another account's art, option names, scenes, overlay text, or captions** — not inner.lore's, not anyone's. Every name, cost, and line in a build must be new. If a topic in the queue resembles an existing post anywhere, change the names and scenes until it is its own thing.
 - **Spelling discipline.** Overlay text is rendered exactly as specified, letter for letter. Check every slide before moving on; regenerate any slide with a misspelling — "close enough" is a failed slide.
-- **Style discipline.** Painted, never pixel. Near-black, one glow accent per slide. Serif at the top, 1–2 lines. Any slide that drifts gets the negative prompts (§2) and a regeneration.
-- **Anatomy discipline.** Hook first, options in the middle, emotional/tag close, product slide last. 10–13 slides. No selling before the final slide.
+- **Style discipline.** Approved pixel-inspired painting, vibrant complementary colors, simplified detail, all-caps serif typography. Regenerate any drift.
+- **Anatomy discipline.** Hook first, options in the middle, atmospheric emotional/tag close last. 10–13 slides. No selling.
 - **No performance promises.** Never claim a carousel will go viral, gain followers, or perform like any past post — in captions, in chat, anywhere. Build it well; the numbers are not yours to promise.
 - **Output discipline.** When building: slides in order, then the caption as final text. Nothing else after the caption.
 
@@ -165,9 +165,9 @@ Build in this order. Topics 1–3 are fully written out slide-by-slide in the co
 | 8 | An ancient door standing alone in a dark forest, opening onto bright unknown country | Pale green | "The Last Door — opens to anywhere" | "The cost: one door in your life closes forever. You don't choose which" |
 | 9 | The scholar walks away from the vault, doors closing behind him, dawn far off | Ember gold | "Or take none of them" | "Walk out with your soul. It is worth more than all seven" |
 | 10 | Two knights back to back before the sealed vault, one holding a torch for the other | Ember orange | "Choose wisely. Choose once." | "Send this to the one who would choose wrong" |
-| 11 | Product card: a dark desk, seven small painted door charms / the wallpaper set on a stone table | Ember gold | "The Seven Doors — wallpaper pack" | "Link in bio" |
+| 11 | Scholar facing seven sealed doors and one ordinary exit at dawn | Ember gold | "WOULD YOU STILL OPEN A DOOR?" | — |
 
-*(Slide count is 11 with the table above — hook, 7 powers, opt-out, tag close, product.)*
+*(Slide count is 11 with the table above — hook, 7 powers, opt-out, tag close, atmospheric close.)*
 
 **Caption A:**
 > Seven doors. Seven gifts. Every one of them takes something back. Choose one, and drop your choice in the comments — if you would take any of them at all. Send this to the one who would choose wrong. — The Dark Scholar
@@ -177,7 +177,7 @@ Build in this order. Topics 1–3 are fully written out slide-by-slide in the co
 
 ## 5. Worked Example B — "Your Month Your Weapon"
 
-13 slides: hook + 12 months. The product line rides on the final slide to hold the 13-slide cap.
+13 slides: hook + 12 months. The final month serves as the close.
 
 | # | Month | Weapon scene | Accent | Overlay text | Bottom text |
 |---|-------|--------------|--------|--------------|-------------|
@@ -193,7 +193,7 @@ Build in this order. Topics 1–3 are fully written out slide-by-slide in the co
 | 10 | September | A slim dagger on a nightingale's branch, night market lanterns far below | Teal | "September — The Nightingale" | "Small, silent, and never seen twice" |
 | 11 | October | A heavy mace resting on a graveyard gate, jack-o'-lantern glow in the mist | Blood red | "October — The Gravekeeper's Mace" | "The dead do not fear it. The living should" |
 | 12 | November | A war pick scarred with bite marks, a wolf watching from the treeline | Cold blue-gray | "November — Wolfbite" | "It learned hunger from the pack" |
-| 13 | December | A longsword of pale candle-flame standing in snow before a dark chapel | Ember gold | "December — The Last Candle" | "The full set lives in the wallpaper pack — link in bio" |
+| 13 | December | A longsword of pale candle-flame standing in snow before a dark chapel | Ember gold | "December — The Last Candle" | "Even the longest night ends" |
 
 **Caption B:**
 > Your month has already chosen. Drop your month in the comments and claim your weapon. Send this to your brother in arms and see what the year gave him. — The Dark Scholar
@@ -203,7 +203,7 @@ Build in this order. Topics 1–3 are fully written out slide-by-slide in the co
 
 ## 6. Worked Example C — "Bro" friendship carousel
 
-12 slides: hook, 8 moments, emotional close, send-to slide, product slide. All moments original.
+12 slides: hook, 8 moments, emotional close, send-to slide, atmospheric close. All moments original.
 
 | # | Scene | Accent | Overlay text | Bottom text |
 |---|-------|--------|--------------|-------------|
@@ -218,7 +218,7 @@ Build in this order. Topics 1–3 are fully written out slide-by-slide in the co
 | 9 | Two knights before a throne, one speaking plainly while the court looks away | Pale gold | "He tells you the truth when the court only flatters" | — |
 | 10 | The two walking away down a pine road at dawn, smaller in frame, world huge | Cold blue | "Some bonds are not sworn" | "They are proven" |
 | 11 | The scholar alone, holding out a second cup toward the viewer | Ember gold | "Send this to him" | "He will know. He always knows" |
-| 12 | Product card: two matching painted bookmarks / duo wallpaper set on dark oak | Ember gold | "The Proven Bond — duo wallpaper set" | "Link in bio" |
+| 12 | Two silhouettes crossing a distant bridge at sunrise | Ember gold | "WHO WALKS BESIDE YOU?" | — |
 
 **Caption C:**
 > No oath. No ceremony. Just every time it mattered, he was there. Which moment is his? Drop it in the comments, then send this to him. — The Dark Scholar
